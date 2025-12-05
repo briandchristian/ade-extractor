@@ -1,0 +1,20 @@
+{
+    "actorKeyValueStoreSchemaVersion": 1,
+    "title": "ADE Extractor Key-Value Store",
+    "description": "Stores grounding images and other extraction artifacts",
+    "collections": {
+        "groundings": {
+            "title": "Grounding Images",
+            "description": "Visual annotations showing where data was extracted from documents",
+            "keyPrefix": "grounding-",
+            "contentTypes": ["image/png", "image/jpeg"]
+        },
+        "inputs": {
+            "title": "Input Data",
+            "description": "Original input configuration",
+            "key": "INPUT",
+            "contentTypes": ["application/json"]
+        }
+    }
+}
+

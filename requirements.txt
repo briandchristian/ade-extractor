@@ -1,0 +1,13 @@
+# Feel free to add your Python dependencies below. For formatting guidelines, see:
+# https://pip.pypa.io/en/latest/reference/requirements-file-format/
+
+# Apify SDK for Actor development
+apify ~= 3.0
+
+# LandingAI ADE library for document extraction with async support
+landingai-ade[aiohttp] >= 0.1.0
+
+# Additional dependencies for testing
+pytest >= 7.0.0
+pytest-asyncio >= 0.21.0
+pytest-mock >= 3.11.0

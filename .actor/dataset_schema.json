@@ -1,0 +1,54 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Extraction Results",
+            "description": "Structured data extracted from documents using LandingAI ADE",
+            "transformation": {
+                "fields": [
+                    "markdown",
+                    "chunks",
+                    "document_source",
+                    "extraction_time_seconds",
+                    "total_time_seconds",
+                    "groundings_count",
+                    "proxy_used"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "markdown": {
+                        "label": "Markdown Content",
+                        "format": "text"
+                    },
+                    "chunks": {
+                        "label": "Document Chunks",
+                        "format": "array"
+                    },
+                    "document_source": {
+                        "label": "Document Source",
+                        "format": "text"
+                    },
+                    "extraction_time_seconds": {
+                        "label": "Extraction Time (s)",
+                        "format": "number"
+                    },
+                    "total_time_seconds": {
+                        "label": "Total Time (s)",
+                        "format": "number"
+                    },
+                    "groundings_count": {
+                        "label": "Groundings Count",
+                        "format": "number"
+                    },
+                    "proxy_used": {
+                        "label": "Proxy Used",
+                        "format": "boolean"
+                    }
+                }
+            }
+        }
+    }
+}

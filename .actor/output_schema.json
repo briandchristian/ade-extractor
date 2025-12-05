@@ -1,0 +1,19 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "LandingAI ADE Extraction Results",
+    "description": "Structured data and markdown extracted from documents using LandingAI's Agentic Document Extraction",
+    "properties": {
+        "dataset": {
+            "type": "string",
+            "title": "Extracted Data",
+            "description": "View extracted structured data and markdown content",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        },
+        "groundingImages": {
+            "type": "string",
+            "title": "Grounding Images",
+            "description": "Visual annotations showing where data was extracted (if saveGroundings was enabled)",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys"
+        }
+    }
+}

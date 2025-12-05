@@ -1,0 +1,6 @@
+{
+  "apiKey": "dTM4aXkyOWdxMXJ1NTJlb3Z5aXFhOkxaczdIWWl5T1AyaFlLaXZkbUdzRks3NGs1OUlKa0V0",
+  "documentUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+  "instructions": "Extract all text and key information from this document.",
+  "saveGroundings": true
+}
